@@ -1,0 +1,71 @@
+* {
+    padding: 0;
+    margin: 0;
+    border-collapse: collapse;
+}
+
+
+body {
+    background-color: rgb(218, 94, 0);
+}
+
+
+main{
+    margin-top: 200px;
+    font-size: 30px;
+}
+
+
+
+.contenedor {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    margin-inline: 650px;
+    margin-top: 20px;
+    
+}
+
+
+.información{
+text-align: center;
+
+
+}
+
+input{
+font-size: 20px;
+
+
+}
+
+.letra {
+    display: block;
+    background-color: grey;
+    width: 30px;
+    padding-left: 10px;
+}
+
+#num_a,
+#num_e,
+#num_i,
+#num_o,
+#num_u {
+    display: block;
+    width: 30px;
+    background-color: rgb(76, 76, 219);
+    margin-top: 30px;
+    padding-left: 10px;
+}
+
+button {
+    display: block;
+    margin-top: 30px;
+    background-color: rgb(76, 76, 219);
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    margin-inline: auto;
+    box-shadow: 2px 2px black;
+}
